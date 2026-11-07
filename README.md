@@ -55,9 +55,9 @@ Aplicação de gerenciamento de tarefas desenvolvida com **JavaScript e LocalSto
 <img src="https://skillicons.dev/icons?i=github" width="45"/>
 </a>
 &nbsp;&nbsp;&nbsp;
-<a href="mailto:luan_santos-silva@estudante.sesisenai.org.br">
 <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
 </a>
+<a href="mailto:luan_santos-silva@estudante.sesisenai.org.br">
 &nbsp;&nbsp;&nbsp;
 <a href="https://instagram.com/santosdev._">
 <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
