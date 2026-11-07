@@ -16,8 +16,7 @@ Atualmente estou desenvolvendo projetos para colocar meus conhecimentos em prát
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,mysql,git,github,vscode&perline=5" />
-
+<img src="https://skillicons.dev/icons?i=html,css,js,python,react,vite,mysql,git,github,vscode&perline=5" />
 </div>
 
 ## Projetos
