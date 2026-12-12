@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=180&section=header&text=Luan%20Santos&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"/>
@@ -17,6 +18,7 @@ Atualmente estou desenvolvendo projetos para colocar meus conhecimentos em prát
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,react,vite,mysql,git,github,vscode&perline=5" />
+
 </div>
 
 ## Projetos
@@ -32,7 +34,6 @@ Sistema web desenvolvido com **HTML, CSS e JavaScript** para cadastro e gerencia
 ### Organiza+
 
 Aplicação de gerenciamento de tarefas desenvolvida com **JavaScript e LocalStorage**.
-
 
 ## Atualmente estudando
 
@@ -51,26 +52,18 @@ Aplicação de gerenciamento de tarefas desenvolvida com **JavaScript e LocalSto
 <div align="center">
 
 <a href="https://github.com/devluanx">
-<img src="https://skillicons.dev/icons?i=github" width="45"/>
+<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-&nbsp;&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=gmail" width="45"/>
-</a>
-<a href="mailto:luan_santos-silva@estudante.sesisenai.org.br">
-&nbsp;&nbsp;&nbsp;
-<a href="https://instagram.com/santosdev._">
-<img src="https://skillicons.dev/icons?i=instagram" width="45"/>
+&nbsp;
+<a href="https://www.linkedin.com/in/luan-santos-ab105a454/">
+<img src="https://img.shields.io/badge/LINKEDIN-87CEEB?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
 
-<br>
+<br><br>
 
 <div align="center">
-
-
-
-<br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=120&section=footer&animation=fadeIn"/>
 
